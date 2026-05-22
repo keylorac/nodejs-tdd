@@ -1,0 +1,17 @@
+{
+  "name": "nodejs-tdd-example",
+  "version": "1.0.0",
+  "description": "Personal project exploring Node.js + Express + Jest following TDD principles",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^6.3.4"
+  }
+}
